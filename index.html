@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="description"
+      content="Professional barbershop specializing in modern and classic haircuts, fades, and beard trims. Style, precision, and personalized service. Book your appointment today!">
+   <meta name="robots" content="index, follow">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <!--=============== FAVICON ===============-->
+   <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+
+   <!--=============== REMIXICONS ===============-->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+
+   <!--=============== SWIPER CSS ===============-->
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+
+   <!--=============== CSS ===============-->
+   <link rel="stylesheet" href="assets/css/styles.css">
+
+   <title>Grace Beauty Center | Centro de Estética</title>
+</head>
+
+<body>
+   <!--==================== HEADER & NAV ====================-->
+   <header class="header" id="header">
+      <nav class="nav container">
+         <a href="/index.html" class="nav__logo">GRACE BEAUTY CENTER</a>
+
+         <div class="nav__menu" id="nav-menu">
+            <ul class="nav__list">
+               <li>
+                  <a href="#inicio" class="nav__link">Inicio</a>
+               </li>
+
+               <li>
+                  <a href="#about" class="nav__link">Nosotros</a>
+               </li>
+
+               <li>
+                  <a href="#work" class="nav__link">Nuestro trabajo</a>
+               </li>
+
+               <li>
+                  <a href="#service" class="nav__link">Servicios</a>
+               </li>
+
+               <li>
+                  <a href="#contact" class="nav__link nav__button">Contacto</a>
+               </li>
+            </ul>
+
+            <!-- Close -->
+            <button class="nav__close" id="nav-close">
+               <i class="ri-close-large-line"></i>
+            </button>
+         </div>
+
+         <!-- Toggle -->
+         <button class="nav__toggle" id="nav-toggle">
+            <i class="ri-menu-line"></i>
+         </button>
+      </nav>
+   </header>
+
+   <!--==================== MAIN ====================-->
+   <main class="main">
+      <!--==================== SECCION INICIO ====================-->
+      <section class="home" id="inicio">
+         <video autoplay muted loop playsinline class="home__bg">
+            <source src="assets/img/home-bg.mp4" type="video/mp4">
+         </video>
+         <div class="home__shadow"></div>
+
+         <div class="home__container container grid">
+            <div class="home__data">
+               <img src="assets/img/home-logo.svg" alt="Estética" class="home__logo">
+
+               <h1 class="home__title">CENTRO DE <br>ESTÉTICA</h1>
+               <p class="home__description">En Grace Beauty Center cuidamos tu cabello, uñas, piel y cuerpo en un solo
+                  lugar, con un servicio cercano, amable y profesional.</p>
+               <a href="#work" class="button">Hecha un vistazo a mi trabajo</a>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== ABOUT SECTION ====================-->
+      <section class="about section" id="about">
+         <div class="about__container container grid">
+            <div class="about__data">
+               <h2 class="section__title">SOBRE <br>NOSOTROS</h2>
+               <p class="about__description">Grace Beauty Center es un centro de estética integral ubicado en Lisino
+                  3121, Col. Camino Real, Guadalupe, Nuevo León, dirigido por una mujer empresaria que se dedica a
+                  cuidar el cabello, las uñas, las pestañas y el bienestar de cada clienta con un servicio
+                  personalizado, amable y profesional; con más de una década acompañando a algunas de las personas que
+                  nos han elegido, el centro se especializa en uñas acrílicas con diseño, manicure y pedicure spa,
+                  rizado y extensiones de pestañas, cortes de cabello, correcciones de color y tonos fantasía,
+                  depilación láser en distintas zonas y drenaje linfático manual cuerpo completo, y cree firmemente que
+                  cada visita debe ser un momento para ti, por lo que ofrece un ambiente cómodo y relajado con bebidas
+                  disponibles, mientras cuida de tu belleza con productos de calidad y técnicas actualizadas, en un
+                  espacio con fácil acceso y estacionamiento disponible muy cerca de Plaza Arcadia.
+               </p>
+            </div>
+
+            <img src="assets/img/about-img.jpg" alt="Hair" class="about__img">
+         </div>
+
+
+      </section>
+
+      <!--==================== WORKS SECTION ====================-->
+      <section class="work section" id="work">
+         <div class="work__container container grid">
+            <div class="work__data swiper">
+               <h2 class="section__title">NUESTRO <br>TRABAJO</h2>
+               <p class="work__description">En Grace Beauty Center ofrecemos servicios integrales de belleza en uñas,
+                  pestañas, cabello, barbería, depilación láser y tratamientos corporales, combinando productos de
+                  calidad, técnicas actualizadas y un trato personalizado para darte resultados que se notan desde la
+                  primera visita en un ambiente cómodo y relajado.</p>
+
+               <!-- Swiper pagination -->
+               <div class="swiper-pagination"></div>
+
+               <!-- Swiper arrows buttons -->
+               <div class="swiper-button-prev"><i class="ri-arrow-left-long-line"></i></div>
+               <div class="swiper-button-next"><i class="ri-arrow-right-long-line"></i></div>
+            </div>
+
+            <div class="work__swiper swiper">
+               <div class="swiper-wrapper">
+                  <article class="work__card swiper-slide">
+                     <img src="assets/img/work-img-1.png" alt="" class="work__img">
+                  </article>
+
+                  <article class="work__card swiper-slide">
+                     <img src="assets/img/work-img-2.png" alt="" class="work__img">
+                  </article>
+
+                  <article class="work__card swiper-slide">
+                     <img src="assets/img/work-img-3.png" alt="" class="work__img">
+                  </article>
+
+                  <article class="work__card swiper-slide">
+                     <img src="assets/img/work-img-4.png" alt="" class="work__img">
+                  </article>
+
+                  <article class="work__card swiper-slide">
+                     <img src="assets/img/work-img-5.png" alt="" class="work__img">
+                  </article>
+
+                  <article class="work__card swiper-slide">
+                     <img src="assets/img/work-img-6.png" alt="" class="work__img">
+                  </article>
+
+                  <article class="work__card swiper-slide">
+                     <img src="assets/img/work-img-7.png" alt="" class="work__img">
+                  </article>
+
+                  <article class="work__card swiper-slide">
+                     <img src="assets/img/work-img-8.png" alt="" class="work__img">
+                  </article>
+
+                  <article class="work__card swiper-slide">
+                     <img src="assets/img/work-img-9.jpg" alt="" class="work__img">
+                  </article>
+
+                  <article class="work__card swiper-slide">
+                     <img src="assets/img/work-img-10.png" alt="" class="work__img">
+                  </article>
+               </div>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== SERVICES SECTION ====================-->
+      <section class="service section" id="service">
+         <div class="service__container container grid">
+            <div class="service__data">
+               <h2 class="section__title">NUESTROS SERVICIOS</h2>
+
+               <ul class="service__prices">
+                  <li class="service__plan">
+                     <h3 class="service__name">Tinte Completo</h3>
+                     <p class="service__price">$900</p>
+                  </li>
+
+                  <li class="service__plan">
+                     <h3 class="service__name">Uñas Esculturales con Diseño</h3>
+                     <p class="service__price">$470</p>
+                  </li>
+
+                  <li class="service__plan">
+                     <h3 class="service__name">Peinado y Maquillaje Glam</h3>
+                     <p class="service__price">$950</p>
+                  </li>
+
+                  <li class="service__plan">
+                     <h3 class="service__name">Facil Básico</h3>
+                     <p class="service__price">400</p>
+                  </li>
+
+                  <li class="service__plan">
+                     <h3 class="service__name">Pestañas Tecnologicas</h3>
+                     <p class="service__price">$650</p>
+                  </li>
+               </ul>
+            </div>
+
+            <div class="service__swiper swiper">
+               <div class="swiper-wrapper">
+                  <article class="service__testimonial swiper-slide">
+                     <p class="service__testimonial-description">Las mejores , excelente servicio , mucha variedad de
+                        diseños en uñas y servicios ¡Me encanta llevo más de 10 años con Grace!</p>
+                     <h3 class="service__testimonial-name">Mariana Campos</h3>
+                  </article>
+
+                  <article class="service__testimonial swiper-slide">
+                     <p class="service__testimonial-description">Tengo aproximadamente 10 años acudiendo a Grace Nails y
+                        me encanta, excelente servicio.</p>
+                     <h3 class="service__testimonial-name">Carolina R.Silva</h3>
+                  </article>
+
+                  <article class="service__testimonial swiper-slide">
+                     <p class="service__testimonial-description">Super recomendable, siempre busca una manera de
+                        agendarte el horario que mejor se adapte a tus tiempos, y el trato excelente</p>
+                     <h3 class="service__testimonial-name">Mayte Ortega</h3>
+                  </article>
+               </div>
+
+               <!-- Swiper pagination -->
+               <div class="swiper-pagination"></div>
+
+               <!-- Swiper arrows buttons -->
+               <div class="swiper-button-prev"><i class="ri-arrow-left-line"></i></div>
+               <div class="swiper-button-next"><i class="ri-arrow-right-line"></i></div>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== CONTACT SECTION ====================-->
+      <section class="contact section" id="contact">
+         <div class="contact__container container grid">
+            <div class="contact__data">
+               <h2 class="section__title">AGENDA <br>TU MOMENTO</h2>
+               <p class="contact__description">¿Tienes dudas sobre nuestros servicios, precios o disponibilidad? Estamos
+                  aquí para ayudarte. Escríbenos o llama para reservar tu cita o consultar cualquier información.</p>
+               <a href="https://wa.me/528119383490" target="_blank" class="button">WhatsApp</a>
+            </div>
+
+            <div class="contact__map">
+               <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d224.75875987360016!2d-100.22799972520065!3d25.666648200000004!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8662c1518a97c031%3A0x42ee92108fb0b11c!2sGrace%20Beauty%20Center!5e0!3m2!1ses-419!2smx!4v1782081772202!5m2!1ses-419!2smx"
+                  width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <div class="contact__content">
+               <article class="contact__card">
+                  <div class="contact__icon"><i class="ri-map-pin-2-fill"></i></div>
+
+                  <div class="contact__info">
+                     <h3 class="contact__title">Ubicación</h3>
+                     <address class="contact__address">
+                        Lisino 3121, Camino Real, 67170 <br>Guadalupe, N.L.
+                     </address>
+                  </div>
+               </article>
+
+               <article class="contact__card">
+                  <div class="contact__icon"><i class="ri-time-fill"></i></div>
+
+                  <div class="contact__info">
+                     <h3 class="contact__title">Horarios</h3>
+                     <p class="contact__adress">
+                        <span>Martes - Sábado: 9am - 8pm</span>
+                        <span>Lunes: 10am - 8pm</span>
+                     </p>
+                  </div>
+               </article>
+
+               <article class="contact__card">
+                  <div class="contact__icon"><i class="ri-phone-fill"></i></div>
+
+                  <div class="contact__info">
+                     <h3 class="contact__title">LLÁMANOS Y AGENDA TU CITA</h3>
+                     <address class="contact__address">
+                        <a href="tel:+528119383490">+52 811-938-3490</a>
+                     </address>
+                  </div>
+               </article>
+            </div>
+         </div>
+      </section>
+   </main>
+
+   <!--==================== FOOTER ====================-->
+   <footer class="footer">
+      <div class="footer__container container grid">
+         <div class="footer__data">
+            <a href="" class="footer__logo">GRACE BEAUTY CENTER</a>
+            <p class="footer__description">Especialistas en realzar tu belleza natural. <br>Visítanos y descubre una
+               experiencia única diseñada para ti.</p>
+         </div>
+
+         <div class="footer__content">
+            <div>
+               <h3 class="footer__title">Menú</h3>
+
+               <ul class="footer__links">
+                  <li>
+                     <a href="#inicio" class="footer__link">Inicio</a>
+                  </li>
+
+                  <li>
+                     <a href="#about" class="footer__link">Nosotros</a>
+                  </li>
+
+                  <li>
+                     <a href="#work" class="footer__link">Nuestro trabajo</a>
+                  </li>
+
+                  <li>
+                     <a href="#service" class="footer__link">Servicios</a>
+                  </li>
+               </ul>
+            </div>
+
+            <div>
+               <h3 class="footer__title">Redes Sociales</h3>
+
+               <ul class="footer__social">
+                  <li>
+                     <a href="https://wa.me/528119383490" target="_blank" class="footer__social-link"><i
+                           class="ri-whatsapp-fill"></i></a>
+                  </li>
+
+                  <li>
+                     <a href="https://www.instagram.com/gracebeautycenter/" target="_blank"
+                        class="footer__social-link"><i class="ri-instagram-fill"></i></a>
+                  </li>
+
+                  <li>
+                     <a href="https://www.facebook.com/Gracebeautycentermty/?locale=es_LA" target="_blank"
+                        class="footer__social-link"><i class="ri-facebook-circle-fill"></i></a>
+                  </li>
+
+                  <li>
+                     <a href="https://www.tiktok.com/@gracebeautycenter" target="_blank" class="footer__social-link"><i
+                           class="ri-tiktok-line"></i></a>
+                  </li>
+               </ul>
+            </div>
+         </div>
+
+         <small class="footer__copy">© 2026 Grace Nails & Beauty Center. Todos los derechos reservados.</small>
+   </footer>
+
+   <!--========== SCROLL UP ==========-->
+
+
+   <!--=============== GSAP ===============-->
+   <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/gsap.min.js"></script>
+   <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/ScrollTrigger.min.js"></script>
+
+   <!--=============== SWIPER JS ===============-->
+   <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+   <!--=============== MAIN JS ===============-->
+   <script src="assets/js/main.js"></script>
+</body>
+
+</html>
